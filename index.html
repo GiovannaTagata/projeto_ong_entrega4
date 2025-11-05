@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ONG Esperança Solidária - Transformando vidas através da educação e solidariedade">
+    <title>ONG Esperança Solidária</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Botão de alternância de tema -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema de cores" title="Alternar entre tema claro e escuro">
+        <span class="theme-icon" aria-hidden="true">🌙</span>
+    </button>
+
+    <!-- Link para pular navegação -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+    <!-- Cabeçalho Principal -->
+    <header role="banner">
+        <div>
+            <h1>ONG Esperança Solidária</h1>
+            <p>Transformando vidas através da solidariedade</p>
+        </div>
+
+        <!-- Menu de Navegação -->
+        <nav role="navigation" aria-label="Menu principal">
+            <ul role="menubar" aria-label="Navegação principal">
+                <li role="none"><a href="#" data-page="inicio" class="nav-link active" role="menuitem" aria-current="page" tabindex="0">Início</a></li>
+                <li role="none"><a href="#" data-page="projetos" class="nav-link" role="menuitem" tabindex="0">Projetos</a></li>
+                <li role="none"><a href="#" data-page="cadastro" class="nav-link" role="menuitem" tabindex="0">Cadastre-se</a></li>
+                <li role="none"><a href="#" data-page="lista" class="nav-link" role="menuitem" tabindex="0">Ver Cadastros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main id="app" id="main-content" role="main" aria-label="Conteúdo principal">
+        <!-- Página Início -->
+        <div id="inicio" class="page active" role="region" aria-label="Página Inicial">
+            <!-- Sobre a ONG -->
+            <section aria-labelledby="sobre-heading">
+                <h2 id="sobre-heading">Sobre Nós</h2>
+                <img src="assets/images/sobre-nos.jpg" alt="Equipe da ONG Esperança Solidária trabalhando com a comunidade" style="max-width: 600px; display: block; margin: 15px auto;">
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>Nossa Missão</h3>
+                        <p>Promover o desenvolvimento social e a cidadania através de ações educativas, culturais e assistenciais, contribuindo para a construção de uma sociedade mais justa e igualitária.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Nossa Visão</h3>
+                        <p>Ser referência em projetos sociais transformadores, reconhecida pela transparência, eficiência e impacto positivo na vida das pessoas em situação de vulnerabilidade.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Nossos Valores</h3>
+                        <ul>
+                            <li>Solidariedade e empatia</li>
+                            <li>Transparência na gestão</li>
+                            <li>Respeito à diversidade</li>
+                            <li>Compromisso com resultados</li>
+                            <li>Trabalho em equipe</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Seção História -->
+            <section>
+                <h2>Nossa História</h2>
+                <img src="assets/images/equipe.jpg" alt="Equipe da ONG Esperança Solidária" style="max-width: 600px; display: block; margin: 15px auto;">
+                <p>Fundada em 2015, a ONG Esperança Solidária nasceu do sonho de um grupo de voluntários que desejavam fazer a diferença em suas comunidades. Ao longo desses anos, já impactamos mais de 5.000 pessoas através de nossos projetos sociais.</p>
+
+                <h3>Conquistas</h3>
+                <ul>
+                    <li>2015 - Fundação da ONG com 10 voluntários</li>
+                    <li>2017 - Primeiro projeto educacional atendendo 200 crianças</li>
+                    <li>2019 - Prêmio de Melhor Projeto Social da Região</li>
+                    <li>2022 - Expansão para 3 comunidades</li>
+                    <li>2024 - Mais de 300 voluntários ativos</li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Página Projetos -->
+        <div id="projetos" class="page" role="region" aria-label="Página de Projetos">
+            <section>
+                <h2>Nossos Projetos Sociais</h2>
+                <p>Desenvolvemos projetos sociais que transformam vidas e fortalecem comunidades. Conheça nossas iniciativas e faça parte dessa corrente do bem!</p>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>Educação para Todos</h3>
+                        <img src="assets/images/educacao.jpg" alt="Projeto Educação para Todos" style="max-width: 600px; display: block; margin: 15px auto;">
+                        <p><strong>Objetivo:</strong> Oferecer reforço escolar e atividades educativas complementares para crianças e adolescentes em situação de vulnerabilidade social.</p>
+                        <p><strong>Público-alvo:</strong> Crianças e adolescentes de 6 a 14 anos</p>
+                        <p><strong>Impacto:</strong> 250 crianças atendidas em 2024</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Saúde e Bem-Estar</h3>
+                        <img src="assets/images/saude.jpg" alt="Projeto Saúde e Bem-Estar" style="max-width: 600px; display: block; margin: 15px auto;">
+                        <p><strong>Objetivo:</strong> Promover acesso a serviços básicos de saúde e atividades de prevenção e promoção da saúde.</p>
+                        <p><strong>Público-alvo:</strong> Comunidade em geral</p>
+                        <p><strong>Impacto:</strong> 600 pessoas atendidas em 2024</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Alimentação Solidária</h3>
+                        <img src="assets/images/alimentacao.jpg" alt="Projeto Alimentação Solidária" style="max-width: 600px; display: block; margin: 15px auto;">
+                        <p><strong>Objetivo:</strong> Combater a fome e a insegurança alimentar através da distribuição de cestas básicas e refeições.</p>
+                        <p><strong>Público-alvo:</strong> Famílias em situação de vulnerabilidade social</p>
+                        <p><strong>Impacto:</strong> 400 famílias atendidas mensalmente</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <!-- Página Cadastro -->
+        <div id="cadastro" class="page" role="region" aria-label="Página de Cadastro">
+            <section aria-labelledby="cadastro-heading">
+                <h2 id="cadastro-heading">Cadastre-se</h2>
+                <img src="assets/images/cadastro.jpg" alt="Voluntários da ONG recepcionando novos membros" style="max-width: 600px; display: block; margin: 15px auto;">
+                <p>Preencha o formulário abaixo e faça parte da nossa comunidade solidária!</p>
+
+                <div id="successMessage" class="success-message" role="alert" aria-live="polite">
+                    ✓ Cadastro realizado com sucesso!
+                </div>
+
+                <form id="formCadastro" aria-label="Formulário de cadastro">
+                    <fieldset>
+                        <legend>Dados Pessoais</legend>
+
+                        <div>
+                            <label for="nome">Nome Completo: *</label>
+                            <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            required
+                            minlength="3"
+                            maxlength="100"
+                            placeholder="Digite seu nome completo"
+                            autocomplete="name">
+                            <span class="error-message" id="erroNome"></span>
+                        </div>
+
+                        <div>
+                            <label for="email">E-mail: *</label>
+                            <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            placeholder="seu.email@exemplo.com"
+                            autocomplete="email">
+                            <span class="error-message" id="erroEmail"></span>
+                        </div>
+
+                        <div>
+                            <label for="cpf">CPF: *</label>
+                            <input 
+                            type="text"
+                            id = "CPF" 
+                            name = "CPF"
+                            required
+                            pattern="[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}" 
+                            placeholder="000.000.000-00" 
+                            title="Formato: 000.000.000-00">
+                            <span class="error-message" id="erroCpf"></span>
+                        </div>
+
+                        <div>
+                            <label for="telefone">Telefone: *</label>
+                            <input
+                            type="tel"
+                            id="telefone"
+                            name="telefone"
+                            required
+                            pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" 
+                            placeholder="(00) 00000-0000"
+                            maxlength="15"
+                            title="Digite o telefone no formato: (00) 00000-0000"
+                            autocomplete="tel">
+                            <span class="error-message" id="erroTelefone"></span>
+                        </div>
+
+                        <div>
+                            <label for="dataNascimento">Data de Nascimento: *</label>
+                             <input
+                            type="date"
+                            id="data-nascimento"
+                            name="data-nascimento"
+                            required
+                            min="1924-01-01"
+                            max="2024-12-31"
+                            autocomplete="bday">
+                            <span class="error-message" id="erroDataNascimento"></span>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Endereço</legend>
+
+                        <div>
+                            <label for="cep">CEP: *</label>
+                            <input
+                            type="text"
+                            id="cep"
+                            name="cep"
+                            required
+                            pattern="[0-9]{5}-[0-9]{3}"
+                            placeholder="00000-000"
+                            maxlength="9"
+                            title="Digite o CEP no formato: 00000-000"
+                            autocomplete="postal-code">
+                            <span class="error-message" id="erroCep"></span>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Como deseja contribuir?</legend>
+
+                        <div>
+                            <input type="checkbox" id="voluntario" name="interesse" value="voluntario">
+                            <label for="voluntario" style="display: inline;">Quero ser voluntário</label>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="doador" name="interesse" value="doador">
+                            <label for="doador" style="display: inline;">Quero ser doador</label>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="newsletter" name="interesse" value="newsletter">
+                            <label for="newsletter" style="display: inline;">Quero receber novidades</label>
+                        </div>
+                        <span class="error-message" id="erroInteresse"></span>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Mensagem</legend>
+
+                        <div>
+                            <label for="mensagem">Conte-nos um pouco sobre você e por que deseja fazer parte da nossa ONG:</label>
+                            <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Termos e Condições</legend>
+
+                        <div>
+                            <input type="checkbox" id="termos" name="termos" value="aceito" required>
+                            <label for="termos" style="display: inline;">Li e aceito os termos e condições *</label>
+                            <span class="error-message" id="erroTermos"></span>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="lgpd" name="lgpd" value="aceito" required>
+                            <label for="lgpd" style="display: inline;">Autorizo o uso dos meus dados conforme a LGPD *</label>
+                            <span class="error-message" id="erroLgpd"></span>
+                        </div>
+                    </fieldset>
+
+                    <div>
+                        <button type="submit">Enviar Cadastro</button>
+                        <button type="reset">Limpar Formulário</button>
+                    </div>
+
+                    <p><small>* Campos obrigatórios</small></p>
+                </form>
+            </section>
+        </div>
+
+        <!-- Página Lista de Cadastros -->
+        <div id="lista" class="page" role="region" aria-label="Página de Cadastros Realizados" >
+            <section aria-labelledby="lista-heading">
+                <h2 id="lista-heading">Cadastros Realizados</h2>
+                <img src="assets/images/voluntarios.jpg" alt="Grupo de voluntários da ONG reunidos" style="max-width: 600px; display: block; margin: 15px auto;">
+                <p>Total de cadastros: <strong id="totalCadastros" aria-live="polite">0</strong></p>
+
+                <div id="listaCadastros" class="cadastros-lista" role="list" aria-label="Lista de cadastros">
+                    <!-- Cadastros serão inseridos aqui via JavaScript -->
+                </div>
+
+                <button id="limparCadastros" style="margin-top: 20px; background-color: #dc2626;" aria-label="Limpar todos os cadastros do sistema">
+                    Limpar Todos os Cadastros
+                </button>
+            </section>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <section>
+            <h2>Contato</h2>
+            <address>
+                <p><strong>ONG Esperança Solidária</strong></p>
+                <p>Av. Paulista, 1000 - Bela Vista</p>
+                <p>São Paulo - SP, CEP: 01234-567</p>
+                <p>Telefone: <a href="tel:+551112345678">(11) 1234-5678</a></p>
+                <p>WhatsApp: <a href="https://wa.me/5511912345678">(11) 91234-5678</a></p>
+                <p>Email: <a href="mailto:contato@esperancasolidaria.org.br">contato@esperancasolidaria.org.br</a></p>
+            </address>
+        </section>
+
+        <section>
+            <h3>Horário de Atendimento</h3>
+            <p>Segunda a Sexta: 9h às 18h</p>
+            <p>Sábado: 9h às 13h</p>
+        </section>
+
+        <section>
+            <h3>Redes Sociais</h3>
+            <ul>
+                <li><a href="#facebook">Facebook</a></li>
+                <li><a href="#instagram">Instagram</a></li>
+                <li><a href="#linkedin">LinkedIn</a></li>
+            </ul>
+        </section>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
